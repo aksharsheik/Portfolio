@@ -1,73 +1,50 @@
-# Welcome to your Lovable project
+# My Data Analyst Portfolio
 
-## Project info
+Hi! I'm **Akshar**, and this is the official GitHub repository for my personal portfolio website:  
+👉 **https://my-story-showcase-81.lovable.app**
 
-**URL**: https://lovable.dev/projects/80c89e3f-d57a-4bbb-98a1-4bc43feb0c88
+I created this portfolio to showcase my projects, skills, and journey as a Data Analyst. It represents my work in data cleaning, analysis, visualization, and dashboard building using tools like Python, SQL, and Power BI.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🚀 About Me
+I am a Data Analyst passionate about turning raw data into meaningful insights.  
+I enjoy exploring datasets, identifying trends, and presenting insights in a clear and simple way.  
+My goal is to solve real-world problems using data and continuously improve my analytical skills.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/80c89e3f-d57a-4bbb-98a1-4bc43feb0c88) and start prompting.
+## 🧰 Skills I Use
+- **Programming:** Python, SQL  
+- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn  
+- **Data Tools:** Jupyter Notebook, MySQL Workbench, Excel  
+- **Visualization:** Power BI  
+- **Concepts:** Data Cleaning, Trend Analysis, Data Modeling, Statistical Analysis  
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 📌 What You’ll Find in This Repository
+This repository contains:
+- The source files and assets used for my portfolio  
+- My project notebooks  
+- Dashboards and visuals  
+- Documentation and updates to my portfolio  
+- Continuous improvements as I grow and learn
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🔍 Projects Featured in My Portfolio
+These are some of the key projects showcased on my website:
 
-Follow these steps:
+### **📊 Global EV Sales Analysis (Power BI)**
+An interactive dashboard analyzing global EV adoption, YOY growth, and market trends.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### **⚡ Energy Consumption Analysis (SQL + Excel)**
+A 20-year global dataset analysis covering energy use, GDP, emissions, and population.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### **🏦 Banking System using Python (OOP)**
+A modular and scalable banking application built using object-oriented programming.
 
-# Step 3: Install the necessary dependencies.
-npm i
+More projects will be added as I build and learn more.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/80c89e3f-d57a-4bbb-98a1-4bc43feb0c88) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
